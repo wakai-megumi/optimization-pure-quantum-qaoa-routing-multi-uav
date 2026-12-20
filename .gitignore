@@ -3,3 +3,7 @@ __pycache__/
 *_results/
 *.pkl
 .ipynb_checkpoints/
+# Figure caches required at the repository root under these exact names by
+# make_instance_figures.py and make_map_figures_v2.py.
+!joint_results__1_.pkl
+!risk_results__1_.pkl

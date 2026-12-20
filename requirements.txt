@@ -1,3 +1,10 @@
+# Runtime dependencies. The uploaded working notebook records Python 3.13.15
+# but does not record the package versions used for the reported runs; the
+# lower bounds below are the declared constraints carried over from the
+# original repository, not a record of the tested versions.
 numpy>=1.24
 scipy>=1.10
 networkx>=3.0
+# Matplotlib is needed only for the figure scripts (make_instance_figures.py,
+# make_map_figures_v2.py, make_figures.py).
+matplotlib

@@ -1,0 +1,6 @@
+# The 12-hex-character code_sha values stored in result pickles are hashes of
+# the .py source bytes. Keep LF line endings on checkout so those hashes stay
+# stable across platforms (including Windows with core.autocrlf=true).
+*.py text eol=lf
+# The two figure caches at the repository root are binary.
+*.pkl binary
