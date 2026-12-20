@@ -141,7 +141,7 @@ Outputs: `fig_instances_risk`, `fig_instances_joint`, `fig_map_energy`, `fig_map
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and the Zenodo archive: https://doi.org/10.5281/zenodo.23281112
+See `CITATION.cff`. Please cite the paper and the Zenodo archive: https://doi.org/10.5281/zenodo.23281111
 
 ## License
 
